@@ -1,4 +1,4 @@
-# https-alash-logistics-website--elimakyn.kz
+
 <!DOCTYPE html>
 <html lang="kk">
 <head>
